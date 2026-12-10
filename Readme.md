@@ -110,8 +110,8 @@ The repository does not include a `requirements.txt`. Install the imported packa
 1. Clone the repository:
 
 ```bash
-git clone <https://github.com/Saraswat2906/RNN_project.git>
-cd <RNN_project>
+git clone <https://github.com/Saraswat2906/imdb-sentiment-simplernn.git>
+cd <imdb-sentiment-simplernn>
 ```
 
 2. Install dependencies:
