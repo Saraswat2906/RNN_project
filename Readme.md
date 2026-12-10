@@ -110,8 +110,8 @@ The repository does not include a `requirements.txt`. Install the imported packa
 1. Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone <https://github.com/Saraswat2906/RNN_project.git>
+cd <RNN_project>
 ```
 
 2. Install dependencies:
@@ -156,6 +156,9 @@ streamlit run app.py
 
 ## Evaluation
 
-Streamlit app.py
+### Streamlit Output
 
 ![Streamlit Output](image.png)
+
+### Project Flow
+![Project Flow](image-1.png)
